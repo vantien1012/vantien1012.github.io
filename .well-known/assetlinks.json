@@ -1,8 +1,1 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {]
-        "namespace": "android_app",
-        "package_name": "io.github.vantien1012.watchroom",
-        "sha256_cert_fingerprints": ["74:7D:E6:B9:B3:43:E9:E2:81:06:47:8B:58:6D:4E:9B:01:27:5D:79:54:47:8A:12:88:F0:45:50:13:C2:0A:50"]
-      }
-    }
+[{"relation":["delegate_permission/common.handle_all_urls"],"target":{"namespace":"android_app","package_name":"io.github.vantien1012.watchroom","sha256_cert_fingerprints":["74:7D:E6:B9:B3:43:E9:E2:81:06:47:8B:58:6D:4E:9B:01:27:5D:79:54:47:8A:12:88:F0:45:50:13:C2:0A:50"]}}]
